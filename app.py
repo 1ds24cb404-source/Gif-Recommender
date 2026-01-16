@@ -35,7 +35,10 @@ from nltk.corpus import stopwords
 # CONFIGURATION
 # ============================================================
 # GIPHY API Key - Replace with your own API key from https://developers.giphy.com/
-GIPHY_API_KEY = "7WdHi3Jj44qp2MMqyQ79HuwTA8Wb3Fzc"
+import streamlit as st
+
+GIPHY_API_KEY = st.secrets["GIPHY_API_KEY"]
+
 
 # GIPHY API endpoint for searching GIFs
 GIPHY_SEARCH_URL = "https://api.giphy.com/v1/gifs/search"
